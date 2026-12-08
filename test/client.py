@@ -314,9 +314,22 @@ class SigstoreClient:
             args.extend(["--trusted-root", str(materials.trusted_root)])
 
         if digest:
+            try:
+                bundle = json.loads(materials.bundle.read_bytes())
+            except (json.JSONDecodeError, UnicodeDecodeError):
+                # Let the client reject malformed bundles in negative tests.
+                bundle = {}
+
+            signature = bundle.get("messageSignature", {})
+            message_digest = signature.get("messageDigest", {})
+            algorithm = message_digest.get("algorithm", {})
+            hash_name = "sha256"
+            if algorithm == "SHA2_384":
+                hash_name = "sha384"
+            elif algorithm == "SHA2_512":
+                hash_name = "sha512"
             artifact = materials.artifact.read_bytes()
-            digest_str = f"sha256:{hashlib.sha256(artifact).hexdigest()}"
-            args.append(digest_str)
+            args.append(f"{hash_name}:{hashlib.new(hash_name, artifact).hexdigest()}")
         else:
             args.append(str(materials.artifact))
 
