@@ -1,0 +1,1 @@
+Happy path of verifying a v0.3 bundle with an ECDSA P-384 ephemeral key, communicating with staging Fulcio, Rekor v1, and the Timestamp Authority.
