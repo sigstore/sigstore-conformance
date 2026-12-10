@@ -2,7 +2,7 @@
   "mediaType": "application/vnd.dev.sigstore.trustedroot+json;version=0.1",
   "tlogs": [
     {
-      "baseUrl": "http://rekor-local",
+      "baseUrl": "http://fa968018fffc",
       "hashAlgorithm": "SHA2_256",
       "publicKey": {
         "rawBytes": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEg3wlh72n8IZDSTwntXnt8/UMo4yv9xAABiZ6GcBbbLvE4h0tOihucXc2rC2nKP22gKnBRMJEoO/yiQoVb7pM4JzAt9P3lwvg9JME630WwDdWbDCHludTmi36C4BgMVjq",
