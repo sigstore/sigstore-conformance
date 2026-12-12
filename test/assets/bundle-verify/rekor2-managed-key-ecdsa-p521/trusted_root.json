@@ -1,0 +1,19 @@
+{
+  "mediaType": "application/vnd.dev.sigstore.trustedroot+json;version=0.1",
+  "tlogs": [
+    {
+      "baseUrl": "https://rekor.example.org",
+      "hashAlgorithm": "SHA2_256",
+      "publicKey": {
+        "rawBytes": "MCowBQYDK2VwAyEAKOkN10pG29Pwwco2QsqQ0atcyN+MVvnyEaYFwGQJK2U=",
+        "keyDetails": "PKIX_ED25519",
+        "validFor": {
+          "start": "2025-01-01T00:00:00Z"
+        }
+      },
+      "logId": {
+        "keyId": "8PqTSqAYQDY9BJ6OpY8jR/y7y56MTupgxMAo7gwBugE="
+      }
+    }
+  ]
+}
