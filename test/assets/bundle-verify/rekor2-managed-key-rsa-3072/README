@@ -1,0 +1,3 @@
+Verify a.txt with a PKIX_RSA_PKCS1V15_3072_SHA256 managed key and a Rekor v2
+hashedrekord. This is leaf 2 of the five-entry test log at rekor.example.org.
+The included trusted root authenticates the log's Ed25519 checkpoint.

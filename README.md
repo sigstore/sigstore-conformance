@@ -85,6 +85,7 @@ See [action.yml](action.yml) for full list of inputs.
 Depending on a client's optional feature support, the following test patterns can be added to the `xfail` config
 - `test_verify*intoto*`: Older, deprecated intoto types that can be ignored for new clients.
 - `test_verify*managed-key-happy-path]`, `test_verify*managed-key-and-trusted-root]`: Tests that require clients to support managed keys
+- `test_verify*rekor2-managed-key-*]`: Rekor v2 managed-key verification. Clients can list just the algorithms they do not support, e.g. `test_verify*rekor2-managed-key-ed25519ph]`, `test_verify*rekor2-managed-key-ecdsa-p521]` or `test_verify*rekor2-managed-key-rsa-*]`.
 
 ## Identity token for signing tests
 
