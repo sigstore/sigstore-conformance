@@ -1,0 +1,4 @@
+This is rekor2-ephemeral-ecdsa-p384 with only tlogEntries[0].logId.keyId
+changed to the ID of log2025-alpha3.rekor.sigstage.dev. Both logs are trusted,
+but the valid checkpoint was signed by log2026-1.us-east4.rekor.sigstage.dev,
+not the log named by the entry. Verification must fail.
