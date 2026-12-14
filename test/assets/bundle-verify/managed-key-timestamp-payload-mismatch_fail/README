@@ -1,0 +1,4 @@
+This is managed-key-happy-path with the RFC 3161 timestamp from
+managed-key-happy-path-ecdsa-p384. The token is valid but timestamps a
+different signature. A verifier using TSA timestamps must reject the token
+even though the managed key, artifact signature and Rekor entry are unchanged.
