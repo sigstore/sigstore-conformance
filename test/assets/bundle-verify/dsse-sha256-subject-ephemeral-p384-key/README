@@ -1,0 +1,8 @@
+Valid v0.3 bundle for an in-toto DSSE envelope signed with an ephemeral ECDSA P-384
+key, timestamped by a Timestamp Authority, and recorded as a Rekor v1 `dsse/0.0.1`
+entry signed by a local ECDSA P-384 Rekor v1 instance (`rekor-local`, since there is
+no public P-384 Rekor v1 instance yet and production Rekor v1 `dsse/0.0.1` does not
+yet verify ECDSA-SHA384 envelopes).
+
+The statement `subject` for `a.txt` only contains a `sha256` digest, decoupling it
+from the signing key's hash algorithm (`SHA-384`).
