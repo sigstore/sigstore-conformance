@@ -1,0 +1,4 @@
+This is an invalid bundle with in-toto metadata in a DSSE envelope:
+* The DSSE envelope contains multiple signatures instead of exactly one
+
+Test creation: In happy-path-intoto-in-dsse-v3, dsseEnvelope.signatures[0] was duplicated to produce two signatures.
