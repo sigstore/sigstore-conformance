@@ -1,7 +1,7 @@
 pytest==9.2.0
 pytest-json-report==1.5.0
 pytest-subtests==0.15.0
-urllib3==2.8.0
+urllib3==2.8.1
 cryptography==51.0.1
 sigstore-protobuf-specs==0.5.2
-platformdirs==4.14.10
+platformdirs==4.16.0
